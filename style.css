@@ -1,0 +1,43 @@
+body {
+            padding-top: 100px;
+        }
+
+        h1 {
+            margin-left: 80px;
+            width: 500px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+       .Button {
+            background-color: #0832bc;
+            border: none;
+            padding: 10px;
+            border-radius: 10px;
+            vertical-align: middle;
+        }
+        .black-bar {
+            background-color: #222222;
+            width: 900px;
+            height: 130px;
+            display: inline-block;
+            padding-left: 20px;
+            color: white;
+            line-height: 130px;
+        }
+
+
+        #errorMsg {
+            color: rgb(132, 59, 59);
+            font-size: 12px;
+            width: 80px;
+            vertical-align: middle;
+            margin-left: 10px;
+            visibility: hidden;
+        }
+
+        input {
+            height: 60px;
+            width: 250px;
+        }
+
